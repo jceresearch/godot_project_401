@@ -1,5 +1,5 @@
 extends Node2D
-#Mob.gs
+#node_2d.gs
 
 @export var enemy_scene: PackedScene
 @export var enemy_count: int = 300

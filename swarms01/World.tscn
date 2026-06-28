@@ -15,7 +15,7 @@ size = Vector2(16, 18)
 [node name="Node2D" type="Node2D"]
 position = Vector2(1, 1)
 
-[node name="Force connected" type="Node2D" parent="."]
+[node name="World" type="Node2D" parent="."]
 script = ExtResource("1_c6gwx")
 
 [node name="Mob" type="Node2D" parent="."]

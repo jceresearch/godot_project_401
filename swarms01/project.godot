@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Project 401"
+config/name="swarms01"
 run/main_scene="res://World.tscn"
 config/features=PackedStringArray("4.5", "Mobile")
 config/icon="res://icon.svg"
@@ -36,29 +36,34 @@ renderer/rendering_method="mobile"
 
 project/editorState=[{
 "column": 0,
-"line": 28,
-"path": "res://node_2d.gd",
-"type": "file"
-}, {
-"column": 0,
-"current": true,
-"line": 18,
-"path": "res://swarm_manager.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 5,
-"path": "res://boid.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 0,
+"line": 1,
 "path": "res://world.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 1,
+"path": "res://node_2d.gd",
 "type": "file"
 }, {
 "column": 0,
 "line": 0,
 "path": "res://enemy.gd",
+"type": "file"
+}, {
+"column": 0,
+"current": true,
+"line": 26,
+"path": "res://boid.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 0,
+"path": "res://swarm_manager.gd",
+"type": "file"
+}, {
+"column": 0,
+"line": 0,
+"path": "res://focus_2.gd",
 "type": "file"
 }]
 project/breakpoints={

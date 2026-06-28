@@ -1,5 +1,5 @@
 extends Node2D
-# EnemyNoPhysics.gd
+# boid.gd
 
 @export var max_speed: float = 300.0
 @export var max_force: float = 800.0
@@ -15,19 +15,18 @@ var _current_focus: Node2D
 var _stopped: bool = false
 var _external_sep: Vector2 = Vector2.ZERO
 
+var activate_boids=false
 func _ready():
 	var sprite_size: Vector2= $Sprite2D.texture.get_size()
 	collision_radius= max(sprite_size.x/2 , sprite_size.y/2)
 	stop_radius=collision_radius * 3 # originally x3
-	
-	
-	
-	
-	
+
 func set_external_separation(v: Vector2) -> void:
 	_external_sep = v
 
 func _physics_process(delta: float) -> void:
+	if activate_boids==false:
+		return
 	var focus := _choose_focus()
 	var desired := Vector2.ZERO
 	

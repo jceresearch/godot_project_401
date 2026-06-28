@@ -1,5 +1,5 @@
 extends Node2D
-
+# creates a force directed graph based on 
 # Graph2D.gd (Godot 4.x) — attach to a Node2D
 
 # ---------- Tunables ----------
