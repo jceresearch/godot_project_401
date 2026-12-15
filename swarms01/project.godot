@@ -8,11 +8,15 @@
 
 config_version=5
 
+[animation]
+
+compatibility/default_parent_skeleton_in_mesh_instance_3d=true
+
 [application]
 
 config/name="swarms01"
 run/main_scene="res://World.tscn"
-config/features=PackedStringArray("4.5", "Mobile")
+config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 
 [input]
@@ -31,43 +35,3 @@ zoom_out={
 [rendering]
 
 renderer/rendering_method="mobile"
-
-[xogot]
-
-project/editorState=[{
-"column": 0,
-"line": 1,
-"path": "res://world.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 1,
-"path": "res://node_2d.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 0,
-"path": "res://enemy.gd",
-"type": "file"
-}, {
-"column": 0,
-"current": true,
-"line": 26,
-"path": "res://boid.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 0,
-"path": "res://swarm_manager.gd",
-"type": "file"
-}, {
-"column": 0,
-"line": 0,
-"path": "res://focus_2.gd",
-"type": "file"
-}]
-project/breakpoints={
-"res://enemy.gd": PackedInt32Array(),
-"res://node_2d.gd": PackedInt32Array(),
-"res://world.gd": PackedInt32Array()
-}
